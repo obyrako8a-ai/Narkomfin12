@@ -1,0 +1,42 @@
+@import url('reset.css');
+@import url('https://fonts.googleapis.com/...');
+@import url('layout.css');
+@import url('content.css');
+@import url('sidebar.css');
+
+body {
+    color: #d7dcc8;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.some-text {
+    color: rgba(128, 128, 255, 0.5);
+    font-weight: bold;
+}
+
+.some-text {
+    margin: 0 auto;
+    border-color: #d7dcc8;
+    border-style: dashed;
+}
+
+.other-text {
+    padding: 5px 10px 15px 20px;
+    /* Верх Право Низ Лево */
+    border-color: #17bc3b;
+    border-style: dotted;
+    margin: 0 auto;
+}
+
+body {
+    /* Шрифт с fallback'ами */
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    /* Размер и насыщенность */
+    font-size: 16px;
+    font-weight: 400; /* normal */
+    /* Межстрочный интервал */
+    line-height: 1.5;
+    /* Цвет текста */
+    color: #333333;
+}
